@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT去AI风格"
+  short_description: "制作或修改 PPT 前先询问，启用后按五条编辑式排版规则逐页设计、复核并说明理由。"
+  default_prompt: "请用 $ppt-editorial-style 制作一份主题为[主题]的 PPT，共[页数]页，按[每页要点]排版，交付时逐页说明理由。"
